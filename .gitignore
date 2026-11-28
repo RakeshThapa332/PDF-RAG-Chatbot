@@ -1,0 +1,7 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Intelligent_Diet_Recommendation_Engine_Using_Unsupervised_Machine_Learning (3).pdf
